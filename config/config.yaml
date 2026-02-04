@@ -1,0 +1,59 @@
+# OpenStack Configuration
+openstack:
+  auth_url: "http://localhost:5000/v3"
+  project_name: "admin"
+  project_domain_name: "default"
+  user_domain_name: "default"
+  region_name: "RegionOne"
+  interface: "public"
+  identity_api_version: 3
+
+# LLM Configuration
+llm:
+  provider: "ollama"
+  model: "mistral:7b-instruct"
+  base_url: "http://localhost:11434"
+  timeout: 30
+
+# MCP Configuration
+mcp:
+  max_context_size: 1000
+  ttl_seconds: 3600
+  persistence_enabled: true
+  persistence_path: "./data/mcp_context.json"
+
+# Agent Configuration
+agents:
+  nova:
+    enabled: true
+    max_retries: 3
+    timeout: 60
+  neutron:
+    enabled: true
+    max_retries: 3
+    timeout: 60
+  glance:
+    enabled: true
+    max_retries: 3
+    timeout: 60
+
+# Heat Configuration
+heat:
+  template_timeout: 1200
+  stack_creation_timeout: 1800
+  max_stacks: 100
+
+# Evaluation Configuration
+evaluation:
+  metrics_collection_interval: 30
+  log_results: true
+  benchmark_mode: false
+  comparison_baseline: "static_heat"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "./logs/orchestration.log"
+  max_file_size: 10485760  # 10MB
+  backup_count: 5

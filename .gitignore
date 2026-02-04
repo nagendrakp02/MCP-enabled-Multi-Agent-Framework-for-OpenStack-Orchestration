@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+
+# Ollama / cache
+.cache/
+.ollama/
+
+# OpenStack
+*.pem
+
+# OS / Editor
+.vscode/
+.DS_Store

@@ -1,0 +1,43 @@
+{
+  "context": {
+    "user_request": {
+      "key": "user_request",
+      "value": "Deploy 2 web servers",
+      "timestamp": 1770238821.681416,
+      "source": "user",
+      "ttl": 3600
+    },
+    "parsed_intent": {
+      "key": "parsed_intent",
+      "value": {
+        "intent": "unknown",
+        "error": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=30)"
+      },
+      "timestamp": 1770238851.7147157,
+      "source": "llm",
+      "ttl": 3600
+    },
+    "agent_decisions": {
+      "key": "agent_decisions",
+      "value": {},
+      "timestamp": 1770238851.715432,
+      "source": "orchestrator",
+      "ttl": 3600
+    },
+    "validated_decisions": {
+      "key": "validated_decisions",
+      "value": {
+        "agent_decisions": {},
+        "validation_results": {},
+        "quota_compliance": {
+          "compliant": true,
+          "details": {}
+        }
+      },
+      "timestamp": 1770238851.7171144,
+      "source": "orchestrator",
+      "ttl": 3600
+    }
+  },
+  "timestamp": 1770238851.7171817
+}
